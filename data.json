@@ -1,0 +1,168 @@
+{
+  "subjects": [
+    {
+      "id": "s189459d63bbb5f0b",
+      "name": "Math",
+      "letter": "M",
+      "color": "#345e2b"
+    },
+    {
+      "id": "s18945a60b0211f6d",
+      "name": "GK",
+      "letter": "G",
+      "color": "#02202c"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s18945a67a4434961",
+      "subject_id": "s189459d63bbb5f0b",
+      "subject_name": "Math",
+      "subject_letter": "M",
+      "subject_color": "#345e2b",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139954
+    },
+    {
+      "id": "s18945a67dade14ff",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139955
+    },
+    {
+      "id": "s18945a680ea4b90e",
+      "subject_id": "s189459d63bbb5f0b",
+      "subject_name": "Math",
+      "subject_letter": "M",
+      "subject_color": "#345e2b",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139956
+    },
+    {
+      "id": "s18945a684d155365",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139957
+    },
+    {
+      "id": "s18945a70b7060a74",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139993
+    },
+    {
+      "id": "s18945a70c10ee554",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139993
+    },
+    {
+      "id": "s18945a70cadc37d7",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139993
+    },
+    {
+      "id": "s18945a70d42c66a4",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139994
+    },
+    {
+      "id": "s18945a70dc6e554e",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139994
+    },
+    {
+      "id": "s18945a70e6d6fe2a",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139994
+    },
+    {
+      "id": "s18945a70ef5f8499",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139994
+    },
+    {
+      "id": "s18945a70f7aad9cd",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139994
+    },
+    {
+      "id": "s18945a70ff88b028",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139994
+    },
+    {
+      "id": "s18945a710dc7cb09",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139995
+    },
+    {
+      "id": "s18945a711a8c327f",
+      "subject_id": "s18945a60b0211f6d",
+      "subject_name": "GK",
+      "subject_letter": "G",
+      "subject_color": "#02202c",
+      "date": "2026-02-15",
+      "interval_minutes": 60,
+      "created_at": 1771139995
+    }
+  ]
+}
